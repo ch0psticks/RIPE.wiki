@@ -4,3 +4,7 @@ Despite the plethora of research done in code injection countermeasures, buffer 
 
 In this paper we present RIPE, **an extension of Wilander's and Kamkar's testbed which covers 850 attack forms**. The main purpose of RIPE is to **provide a standard way of testing the coverage of a defense mechanism against buffer overflows.** In order to test RIPE we use it to empirically evaluate some of the newer prevention techniques. Our results show that the most popular, publicly available countermeasures cannot prevent all of RIPE's buffer overflow attack forms. ProPolice misses 60%, LibsafePlus+TIED misses 23%, CRED misses 21%, and Ubuntu 9.10 with nonexecutable memory and stack protection misses 11%.
 
+
+## Paper Info
+
+http://dl.acm.org/citation.cfm?doid=2076732.2076739
